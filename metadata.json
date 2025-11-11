@@ -1,0 +1,8 @@
+{
+  "name": "EVIE",
+  "description": "An empathic voice interface powered by A.I.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
